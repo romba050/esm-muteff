@@ -1,3 +1,12 @@
+---
+title: ESM-2 Mutational Scanner
+emoji: 🧬
+colorFrom: red
+colorTo: blue
+sdk: docker
+pinned: false
+---
+
 # esm-muteff
 
 Zero-shot mutational scanning of protein sequences using Meta's ESM-2 protein language model.
