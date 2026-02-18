@@ -1,0 +1,8 @@
+torch
+transformers
+streamlit
+plotly
+numpy
+pandas
+requests
+pytest

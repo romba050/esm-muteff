@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# HuggingFace model cache (large, don't commit)
+~/.cache/huggingface/
+
+# The cache/ .npy files SHOULD be committed so the HF Space loads instantly.
+# To exclude them locally during development, comment out the line below:
+# cache/*.npy
